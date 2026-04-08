@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #111827;
+  padding: 30px;
+  border-radius: 16px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.moves {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.move-box {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  width: 45%;
+}
+
+.move-box span {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.move-box h2 {
+  margin-top: 8px;
+}
+
+.score {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.score-box {
+  background: #1f2937;
+  padding: 12px;
+  border-radius: 10px;
+  width: 45%;
+}
+
+.score-box span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.score-box h3 {
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.winner {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.buttons button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.reset {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: 0.2s;
+}
+
+.reset:hover {
+  background: #dc2626;
+}
+
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.roundsPlayes,
+.userStreak {
+  font-size: 16px;
+  background: #1f2937;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
